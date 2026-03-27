@@ -1,0 +1,12 @@
+def fibonacci_sequence(n):
+    a, b = 1, 1
+    result = []
+
+    for _ in range(n):
+        result.append(str(a))
+        a, b = b, a + b
+
+    print(', '.join(result))
+
+
+fibonacci_sequence(10)
